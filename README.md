@@ -1,4 +1,4 @@
-#✦ about me
+✦ about me
 * **pronouns:** use he/him if we don't know each other. 
 * **timezone:** UTC+2 (EET)
 * **yume status:** non-sharing (doubles dni)
